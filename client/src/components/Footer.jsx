@@ -17,7 +17,7 @@ function Footer() {
                     {/* Social Links */}
                     <div className="flex space-x-4">
                         <a
-                            href="https://x.com/lunatic_ak_"
+                            href="https://x.com/crisis078"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-300 hover:text-primary transition-colors"
@@ -26,7 +26,7 @@ function Footer() {
                             <Twitter className="h-5 w-5" />
                         </a>
                         <a
-                            href="https://www.linkedin.com/in/aniket00736/"
+                            href="https://www.linkedin.com/in/vallurianuhya29"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-300 hover:text-primary transition-colors"
@@ -35,7 +35,7 @@ function Footer() {
                             <Linkedin className="h-5 w-5" />
                         </a>
                         <a
-                            href="https://github.com/pentoshi007"
+                            href="https://github.com/Anuhyaaa"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-gray-300 hover:text-primary transition-colors"
